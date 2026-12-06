@@ -17,7 +17,7 @@ class BootCompletedReceiver : BroadcastReceiver() {
             "android.intent.action.QUICKBOOT_POWERON",
             Intent.ACTION_MY_PACKAGE_REPLACED,
             Intent.ACTION_TIMEZONE_CHANGED,
-            Intent.ACTION_TIME_SET
+            Intent.ACTION_TIME_CHANGED
         )
         if (action !in validActions) return
 
