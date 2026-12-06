@@ -31,7 +31,7 @@ jobs:
         run: yes | ${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager --licenses || true
 
       - name: Kompilasi APK Debug
-        run: gradle assembleDebug --no-daemon --stacktrace
+        run: gradle assembleDebug --no-daemon --console=plain
 
       - name: Siapkan Nama File APK
         run: cp app/build/outputs/apk/debug/app-debug.apk JadwalSholat-v1.0.apk
